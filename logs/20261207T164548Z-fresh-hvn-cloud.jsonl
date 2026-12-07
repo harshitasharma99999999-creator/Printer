@@ -1,0 +1,7 @@
+{"timestamp": "2026-12-07T16:45:48+00:00", "event": "run_started", "run_id": "20261207T164548Z", "dry_run": false}
+{"timestamp": "2026-12-07T16:45:48+00:00", "event": "item_selected", "item_id": "fresh-hvn-fresh-pomegranate-juice", "item_name": "Fresh Pomegranate Juice"}
+{"timestamp": "2026-12-07T16:45:49+00:00", "event": "copy_generated", "title": "Fresh HVN Fresh Pomegranate Juice #Shorts"}
+{"timestamp": "2026-12-07T16:46:07+00:00", "event": "video_generated", "duration_seconds": 18.0, "avatar_status": "music-only (voiceover disabled)", "product_visual": "assets/product_images/fresh-hvn-default-can.png", "background_music": "assets/music/fresh-upbeat-loop.wav", "voiceover": "disabled"}
+{"timestamp": "2026-12-07T16:46:10+00:00", "event": "youtube_complete", "result": {"status": "uploaded", "video_id": "n3_hq9WctKY", "url": "https://www.youtube.com/shorts/n3_hq9WctKY"}}
+{"timestamp": "2026-12-07T16:48:00+00:00", "event": "instagram_complete", "result": {"status": "uploaded", "provider": "upload_post", "media_id": null, "url": "https://www.instagram.com/reel/Dgp5FQtOYUs/", "raw_status": null, "request_id": "dc0ef3ea-3c5d-4964-8336-a983d24d08c0"}}
+{"timestamp": "2026-12-07T16:48:00+00:00", "event": "run_complete", "youtube": {"status": "uploaded", "video_id": "n3_hq9WctKY", "url": "https://www.youtube.com/shorts/n3_hq9WctKY"}, "instagram": {"status": "uploaded", "provider": "upload_post", "media_id": null, "url": "https://www.instagram.com/reel/Dgp5FQtOYUs/", "raw_status": null, "request_id": "dc0ef3ea-3c5d-4964-8336-a983d24d08c0"}}
